@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cinzel', serif;
+}
+
+body, html {
+  height: 100%;
+  overflow: hidden;
+  color: white;
+}
+
+/* VIDEO */
+#bgVideo {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* OVERLAY */
+.overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+/* CONTENT */
+.container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* TEXT */
+h1 {
+  font-size: 50px;
+}
+
+p {
+  margin: 10px 0;
+}
+
+/* PROFILE */
+.profile {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 20px 0;
+  border: 3px solid white;
+}
+
+/* SOCIAL */
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  font-size: 28px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.3);
+  filter: drop-shadow(0 0 10px white);
+}
+
+/* WARNA */
+.rb { color: #ffffff; }
+.tt { color: #ff0050; }
+.dc { color: #5865F2; }
+.sw { color: #ffcc00; }
+
+/* MUSIC BUTTON */
+.music-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.music-btn:hover {
+  background: rgba(255,255,255,0.4);
+}
